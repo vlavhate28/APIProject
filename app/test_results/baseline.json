@@ -1,0 +1,21 @@
+{
+    "repository": "customer-api",
+    "commit": "abc123",
+    "tests": {
+        "TC001": {
+            "status": "PASS",
+            "http_status": 200
+        },
+        "TC002": {
+            "status": "PASS",
+            "http_status": 404
+        },
+        "TC003": {
+
+
+    
+            "status": "PASS",
+            "http_status": 422
+        }
+    }
+}
